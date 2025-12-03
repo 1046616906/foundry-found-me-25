@@ -1,0 +1,16 @@
+{
+  // *** 解决路径重映射问题 (Remappings) ***
+  "solidity.packageDefaultDependenciesContractsDirectory": "src",
+  "solidity.packageDefaultDependenciesDirectory": "lib",
+  // *** 格式化设置 (推荐使用 Foundry 内建的格式化器) ***
+  "editor.formatOnSave": true,
+  "[solidity]": {
+    "editor.defaultFormatter": "JuanBlanco.solidity"
+  },
+  "solidity.formatter": "forge",
+  "solidity.remappings": [
+    "forge-std/=lib/forge-std/src/"
+  ],
+  // *** 编译版本一致性 (可选) ***
+  // 请务必将版本号替换为您项目中 `foundry.toml` 里的版本
+}
